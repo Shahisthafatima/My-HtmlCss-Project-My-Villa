@@ -1,0 +1,282 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #8b5770;
+  line-height: 1.6;
+}
+
+/* Topbar */
+.topbar {
+  background-color: #f5f5f5;
+  padding: 10px 20px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+
+/* Navigation Bar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  background-color: #925d79;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #000;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: #613e4f;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  padding : 0 10px;
+  
+}
+.nav-links li a i {
+  font-size: 18px;
+  transition: color 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #9a6f82;
+}
+
+.visit-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #724655; /* your theme color */
+    color: #fff;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.visit-btn i {
+    font-size: 16px;
+}
+
+.visit-btn:hover {
+    background-color: #5a3443;
+    transform: translateY(-3px);
+}
+/* Hero Section */
+.hero {
+  background-color: #000;
+  color: #faf4f4f8;
+  font-style: italic;
+  padding: 100px 30px;
+  background-image: url("https://cdn.thegoavilla.com/landscape/03045.jpg");
+  text-align: center;
+  background-repeat: no-repeat;
+  background-position: center;
+
+}
+
+.hero h2 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+}
+
+/* Section headings */
+section h2 {
+  text-align: center;
+  font-size: 36px;
+  margin: 40px 0 20px;
+}
+
+/* Filters */
+.filters {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.filters button {
+  border: none;
+  background-color: #eee;
+  padding: 10px 20px;
+  margin: 0 5px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.filters button.active,
+.filters button:hover {
+  background-color: #613e4f;
+  color: white;
+}
+
+/* Property Cards */
+.property-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.property-card {
+  width: 300px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px #ccc;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.property-card:hover{
+    transform: translateY(-5px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0,1.5);
+} 
+.property-card img{
+    width: 100px;
+    height: 200px;
+    object-fit: cover;
+}
+property-info {
+  padding: 20px;
+}
+
+.property-info .tag {
+  background-color: #66485d;
+  color: #fff;
+  font-size: 12px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.property-info h3 {
+  color: #724655;
+  margin-bottom: 8px;
+}
+
+.property-info ul {
+  list-style: none;
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.property-info ul li {
+  margin-bottom: 5px;
+}
+
+.property-info .visit-btn {
+  background-color: #000;
+  padding: 8px 16px;
+  font-size: 14px;
+  text-decoration: none;
+  color: #fff;
+  border-radius: 20px;
+}
+
+.property-info .visit-btn:hover {
+  background-color: #333;
+}
+
+/* Details Section */
+.details-section .details-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 30px;
+  padding: 0 30px 60px;
+}
+
+.details-section img {
+  width: 100%;
+  max-width: 500px;
+  border-radius: 10px;
+}
+
+.details-section p {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+
+/* Contact Section */
+.contact-section {
+  background-color: #f9f9f9;
+  padding: 60px 30px;
+}
+
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  justify-content: center;
+}
+
+.contact-container form {
+  flex: 1 1 300px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-container input,
+.contact-container textarea {
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 100%;
+}
+
+.contact-container button {
+  background-color:  #724655;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-container button:hover {
+  background-color:  #724655;
+}
+
+.contact-info {
+  flex: 1 1 200px;
+  font-size: 16px;
+}
+
+/* Footer */
+footer {
+  background-color: #000;
+  color: #fff;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+}
